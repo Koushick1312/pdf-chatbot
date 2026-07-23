@@ -1,0 +1,85 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chatbot UI</title>
+    <style>
+        :root{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial;--bg:#f6f7fb;--accent:#2563eb;--bot:#eef2ff;--user:#e6ffe9}
+        body{margin:0;background:var(--bg);display:flex;align-items:center;justify-content:center;height:100vh}
+        .chat-wrap{width:420px;height:640px;background:#fff;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.08);display:flex;flex-direction:column;overflow:hidden}
+        header{padding:16px;border-bottom:1px solid #eef2f5;background:linear-gradient(90deg,#fff,#fafcff)}
+        header h1{font-size:16px;margin:0}
+        .messages{flex:1;padding:16px;overflow:auto;display:flex;flex-direction:column;gap:12px;background:linear-gradient(#fbfdff, #fff)}
+        .msg{max-width:78%;padding:10px 12px;border-radius:12px;line-height:1.35;word-wrap:break-word}
+        .msg.user{margin-left:auto;background:var(--user);border-bottom-right-radius:6px}
+        .msg.bot{margin-right:auto;background:var(--bot);border-bottom-left-radius:6px}
+        .meta{font-size:12px;color:#6b7280;margin-top:6px}
+        form{display:flex;padding:12px;border-top:1px solid #eef2f5;gap:8px}
+        input[type="text"]{flex:1;padding:10px 12px;border-radius:10px;border:1px solid #e6e9ef;outline:none}
+        input[type="text"]:focus{box-shadow:0 0 0 3px rgba(37,99,235,0.08);border-color:var(--accent)}
+        button.send{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;border:none;cursor:pointer}
+        button.send[disabled]{opacity:.6;cursor:default}
+        .loading-dot{display:inline-block;width:6px;height:6px;margin-left:6px;border-radius:50%;background:#94a3b8;animation:blink 1s infinite}
+        @keyframes blink{0%,80%,100%{opacity:0.2}40%{opacity:1}}
+    </style>
+</head>
+<body>
+    <div class="chat-wrap" role="application" aria-label="Chatbot">
+        <header><h1>Example Chatbot</h1></header>
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <form id="chatForm" autocomplete="off">
+            <input id="input" type="text" name="message" placeholder="Type a message…" aria-label="Message" required />
+            <button class="send" type="submit">Send</button>
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('chatForm');
+        const input = document.getElementById('input');
+        const messages = document.getElementById('messages');
+
+        function appendMessage(text, who){
+            const el = document.createElement('div');
+            el.className = 'msg ' + who;
+            el.textContent = text;
+            messages.appendChild(el);
+            messages.scrollTop = messages.scrollHeight;
+            return el;
+        }
+        
+
+        async function sendToServer(text){
+            const res = await fetch('/chat', {
+                method: 'POST',
+                headers: {'Content-Type':'application/json'},
+                body: JSON.stringify({message: text})
+            });
+            if(!res.ok) throw new Error('Network error');
+            return res.json(); // expects { reply: "..." }
+        }
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const text = input.value.trim();
+            if(!text) return;
+            appendMessage(text, 'user');
+            input.value = '';
+            const placeholder = appendMessage('Thinking', 'bot');
+            // add simple animated dots
+            const dot = document.createElement('span'); dot.className = 'loading-dot';
+            placeholder.appendChild(dot);
+
+            try {
+                const json = await sendToServer(text);
+                placeholder.textContent = json.reply ?? 'No reply';
+            } catch (err) {
+                placeholder.textContent = 'Error: Could not reach server';
+                console.error(err);
+            }
+        });
+    </script>
+</body>
+</html>

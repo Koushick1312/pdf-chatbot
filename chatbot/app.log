@@ -1,0 +1,76 @@
+2026-07-02 15:31:32,262 - chatbot - INFO - [index.py:9] - Initializing indexing script...
+2026-07-02 15:31:32,272 - chatbot - INFO - [database.py:45] - Database initialized successfully.
+2026-07-02 15:31:32,272 - chatbot - INFO - [index.py:19] - Found default document: D:\programs\chatbot\Atezhare_Project_Report.docx.pdf
+2026-07-02 15:31:32,274 - chatbot - INFO - [index.py:26] - Copied default PDF to upload folder: D:\programs\chatbot\uploads\Atezhare_Project_Report.docx.pdf
+2026-07-02 15:31:32,279 - chatbot - INFO - [chatbot.py:116] - Processing PDF for index update: D:\programs\chatbot\uploads\Atezhare_Project_Report.docx.pdf
+2026-07-02 15:31:32,283 - chatbot - INFO - [database.py:45] - Database initialized successfully.
+2026-07-02 15:31:32,285 - chatbot - INFO - [chatbot.py:68] - Initiating LLM load sequence...
+2026-07-02 15:31:32,287 - chatbot - INFO - [app.py:178] - Starting Flask application...
+2026-07-02 15:31:32,287 - chatbot - INFO - [chatbot.py:73] - Using device: cpu, Data type: torch.float32
+2026-07-02 15:31:32,288 - chatbot - INFO - [chatbot.py:79] - Attempting to load model: Qwen/Qwen2.5-1.5B-Instruct
+2026-07-02 15:31:35,020 - chatbot - INFO - [chatbot.py:31] - Initializing embeddings model: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 15:31:42,832 - chatbot - INFO - [chatbot.py:33] - Embeddings model loaded successfully.
+2026-07-02 15:31:42,833 - chatbot - INFO - [chatbot.py:42] - Loading existing FAISS index from: D:\programs\chatbot\faiss_index
+2026-07-02 15:31:43,505 - chatbot - INFO - [chatbot.py:49] - FAISS index loaded successfully.
+2026-07-02 15:31:43,505 - chatbot - INFO - [chatbot.py:145] - Appending chunks to existing FAISS index...
+2026-07-02 15:31:43,607 - chatbot - INFO - [chatbot.py:98] - Model Qwen/Qwen2.5-1.5B-Instruct loaded successfully.
+2026-07-02 15:31:46,311 - chatbot - INFO - [chatbot.py:150] - FAISS index updated and saved to: D:\programs\chatbot\faiss_index
+2026-07-02 15:31:46,311 - chatbot - INFO - [index.py:34] - FAISS index created successfully from default PDF.
+2026-07-02 15:31:49,668 - chatbot - INFO - [database.py:45] - Database initialized successfully.
+2026-07-02 15:31:49,668 - chatbot - INFO - [chatbot.py:68] - Initiating LLM load sequence...
+2026-07-02 15:31:49,670 - chatbot - INFO - [app.py:178] - Starting Flask application...
+2026-07-02 15:31:49,670 - chatbot - INFO - [chatbot.py:73] - Using device: cpu, Data type: torch.float32
+2026-07-02 15:31:49,670 - chatbot - INFO - [chatbot.py:79] - Attempting to load model: Qwen/Qwen2.5-1.5B-Instruct
+2026-07-02 15:31:58,365 - chatbot - INFO - [chatbot.py:98] - Model Qwen/Qwen2.5-1.5B-Instruct loaded successfully.
+2026-07-02 15:33:20,766 - chatbot - INFO - [app.py:105] - Saved uploaded file to d:\programs\chatbot\uploads\Atezhare_Project_Report.docx.pdf
+2026-07-02 15:33:20,770 - chatbot - INFO - [chatbot.py:116] - Processing PDF for index update: d:\programs\chatbot\uploads\Atezhare_Project_Report.docx.pdf
+2026-07-02 15:33:23,872 - chatbot - INFO - [chatbot.py:31] - Initializing embeddings model: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 15:33:29,576 - chatbot - INFO - [chatbot.py:33] - Embeddings model loaded successfully.
+2026-07-02 15:33:29,576 - chatbot - INFO - [chatbot.py:42] - Loading existing FAISS index from: d:\programs\chatbot\faiss_index
+2026-07-02 15:33:29,707 - chatbot - INFO - [chatbot.py:49] - FAISS index loaded successfully.
+2026-07-02 15:33:29,707 - chatbot - INFO - [chatbot.py:145] - Appending chunks to existing FAISS index...
+2026-07-02 15:33:32,725 - chatbot - INFO - [chatbot.py:150] - FAISS index updated and saved to: d:\programs\chatbot\faiss_index
+2026-07-02 15:33:44,626 - chatbot - INFO - [app.py:39] - Created new session ID: 4e7f2ece-dbde-4a5b-85fb-4d6b5806733a
+2026-07-02 15:34:13,505 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 4e7f2ece-dbde-4a5b-85fb-4d6b5806733a
+2026-07-02 15:34:58,894 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 4e7f2ece-dbde-4a5b-85fb-4d6b5806733a
+2026-07-02 15:35:58,986 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 4e7f2ece-dbde-4a5b-85fb-4d6b5806733a
+2026-07-02 15:36:06,759 - chatbot - INFO - [app.py:105] - Saved uploaded file to d:\programs\chatbot\uploads\Business_Catalyzer_new_report.pdf
+2026-07-02 15:36:06,763 - chatbot - INFO - [chatbot.py:116] - Processing PDF for index update: d:\programs\chatbot\uploads\Business_Catalyzer_new_report.pdf
+2026-07-02 15:36:07,992 - chatbot - INFO - [chatbot.py:145] - Appending chunks to existing FAISS index...
+2026-07-02 15:36:10,352 - chatbot - INFO - [chatbot.py:150] - FAISS index updated and saved to: d:\programs\chatbot\faiss_index
+2026-07-02 15:37:07,419 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 4e7f2ece-dbde-4a5b-85fb-4d6b5806733a
+2026-07-02 15:39:08,927 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 4e7f2ece-dbde-4a5b-85fb-4d6b5806733a
+2026-07-02 15:44:57,596 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 4e7f2ece-dbde-4a5b-85fb-4d6b5806733a
+2026-07-02 15:51:25,091 - chatbot - INFO - [app.py:39] - Created new session ID: 965bc30a-d15b-43b9-a72b-04dc1bcd7b7d
+2026-07-02 15:51:31,837 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 965bc30a-d15b-43b9-a72b-04dc1bcd7b7d
+2026-07-02 15:51:56,399 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 965bc30a-d15b-43b9-a72b-04dc1bcd7b7d
+2026-07-02 15:52:14,187 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 965bc30a-d15b-43b9-a72b-04dc1bcd7b7d
+2026-07-03 14:33:18,698 - chatbot - INFO - [database.py:45] - Database initialized successfully.
+2026-07-03 14:33:18,698 - chatbot - INFO - [chatbot.py:68] - Initiating LLM load sequence...
+2026-07-03 14:33:18,700 - chatbot - INFO - [app.py:178] - Starting Flask application...
+2026-07-03 14:33:18,700 - chatbot - INFO - [chatbot.py:73] - Using device: cpu, Data type: torch.float32
+2026-07-03 14:33:18,700 - chatbot - INFO - [chatbot.py:79] - Attempting to load model: Qwen/Qwen2.5-1.5B-Instruct
+2026-07-03 14:33:27,427 - chatbot - INFO - [chatbot.py:98] - Model Qwen/Qwen2.5-1.5B-Instruct loaded successfully.
+2026-07-03 14:33:34,589 - chatbot - INFO - [database.py:45] - Database initialized successfully.
+2026-07-03 14:33:34,591 - chatbot - INFO - [chatbot.py:68] - Initiating LLM load sequence...
+2026-07-03 14:33:34,593 - chatbot - INFO - [app.py:178] - Starting Flask application...
+2026-07-03 14:33:34,593 - chatbot - INFO - [chatbot.py:73] - Using device: cpu, Data type: torch.float32
+2026-07-03 14:33:34,593 - chatbot - INFO - [chatbot.py:79] - Attempting to load model: Qwen/Qwen2.5-1.5B-Instruct
+2026-07-03 14:33:43,598 - chatbot - INFO - [chatbot.py:98] - Model Qwen/Qwen2.5-1.5B-Instruct loaded successfully.
+2026-07-23 13:26:44,847 - chatbot - INFO - [database.py:45] - Database initialized successfully.
+2026-07-23 13:26:44,849 - chatbot - INFO - [chatbot.py:68] - Initiating LLM load sequence...
+2026-07-23 13:26:44,854 - chatbot - INFO - [app.py:178] - Starting Flask application...
+2026-07-23 13:26:44,854 - chatbot - INFO - [chatbot.py:73] - Using device: cpu, Data type: torch.float32
+2026-07-23 13:26:44,855 - chatbot - INFO - [chatbot.py:79] - Attempting to load model: Qwen/Qwen2.5-1.5B-Instruct
+2026-07-23 13:26:59,157 - chatbot - INFO - [chatbot.py:98] - Model Qwen/Qwen2.5-1.5B-Instruct loaded successfully.
+2026-07-23 13:27:38,785 - chatbot - INFO - [database.py:45] - Database initialized successfully.
+2026-07-23 13:27:38,790 - chatbot - INFO - [chatbot.py:68] - Initiating LLM load sequence...
+2026-07-23 13:27:38,804 - chatbot - INFO - [app.py:178] - Starting Flask application...
+2026-07-23 13:27:38,805 - chatbot - INFO - [chatbot.py:73] - Using device: cpu, Data type: torch.float32
+2026-07-23 13:27:38,813 - chatbot - INFO - [chatbot.py:79] - Attempting to load model: Qwen/Qwen2.5-1.5B-Instruct
+2026-07-23 13:28:02,011 - chatbot - INFO - [chatbot.py:98] - Model Qwen/Qwen2.5-1.5B-Instruct loaded successfully.
+2026-07-23 13:28:26,274 - chatbot - INFO - [chatbot.py:31] - Initializing embeddings model: sentence-transformers/all-MiniLM-L6-v2
+2026-07-23 13:28:36,556 - chatbot - INFO - [chatbot.py:33] - Embeddings model loaded successfully.
+2026-07-23 13:28:36,560 - chatbot - INFO - [chatbot.py:42] - Loading existing FAISS index from: d:\programs\chatbot\faiss_index
+2026-07-23 13:28:40,185 - chatbot - INFO - [chatbot.py:49] - FAISS index loaded successfully.
+2026-07-23 13:29:53,452 - chatbot - INFO - [app.py:67] - Saved chat exchange to DB for session: 965bc30a-d15b-43b9-a72b-04dc1bcd7b7d

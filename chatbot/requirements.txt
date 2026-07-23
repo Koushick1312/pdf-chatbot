@@ -1,0 +1,12 @@
+flask
+transformers
+torch
+accelerate
+sentence-transformers
+langchain
+langchain-community
+langchain-text-splitters
+pypdf
+faiss-cpu
+pdfplumber
+huggingface_hub
